@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:46:31.969590+00:00",
+  "generated_at": "2026-12-02T01:29:56.331060+00:00",
   "base": "LON",
   "corridors": [
     {
@@ -717,6 +717,10 @@
         {
           "date": "2026-11-30",
           "min_price": 230.0
+        },
+        {
+          "date": "2026-12-02",
+          "min_price": 230.0
         }
       ],
       "current_cheapest": {
@@ -737,59 +741,59 @@
           "return_date": null
         },
         {
-          "price": 242.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/YVR0212LON1",
-          "origin": "YVR",
-          "depart_date": "2026-12-02",
-          "return_date": null
-        },
-        {
-          "price": 242.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/YVR0312LON1",
-          "origin": "YVR",
-          "depart_date": "2026-12-03",
-          "return_date": null
-        },
-        {
-          "price": 242.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/YVR0412LON1",
-          "origin": "YVR",
-          "depart_date": "2026-12-04",
-          "return_date": null
-        },
-        {
-          "price": 242.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/YVR0512LON1",
-          "origin": "YVR",
-          "depart_date": "2026-12-05",
-          "return_date": null
-        },
-        {
-          "price": 242.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/YVR0612LON1",
-          "origin": "YVR",
-          "depart_date": "2026-12-06",
-          "return_date": null
-        },
-        {
-          "price": 253.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/YVR0112LON1",
-          "origin": "YVR",
-          "depart_date": "2026-12-01",
-          "return_date": null
-        },
-        {
           "price": 287.0,
           "carrier": null,
           "deep_link": "https://www.aviasales.com/search/YVR3012LON1",
           "origin": "YVR",
           "depart_date": "2026-12-30",
+          "return_date": null
+        },
+        {
+          "price": 385.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/YVR0912LON1",
+          "origin": "YVR",
+          "depart_date": "2026-12-09",
+          "return_date": null
+        },
+        {
+          "price": 404.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/YVR0812LON1",
+          "origin": "YVR",
+          "depart_date": "2026-12-08",
+          "return_date": null
+        },
+        {
+          "price": 436.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/YVR2312LON1",
+          "origin": "YVR",
+          "depart_date": "2026-12-23",
+          "return_date": null
+        },
+        {
+          "price": 436.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/YVR2412LON1",
+          "origin": "YVR",
+          "depart_date": "2026-12-24",
+          "return_date": null
+        },
+        {
+          "price": 436.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/YVR2512LON1",
+          "origin": "YVR",
+          "depart_date": "2026-12-25",
+          "return_date": null
+        },
+        {
+          "price": 436.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/YVR2612LON1",
+          "origin": "YVR",
+          "depart_date": "2026-12-26",
           "return_date": null
         }
       ],
@@ -1453,6 +1457,10 @@
         {
           "date": "2026-11-30",
           "min_price": 466.0
+        },
+        {
+          "date": "2026-12-02",
+          "min_price": 466.0
         }
       ],
       "current_cheapest": {
@@ -1513,19 +1521,19 @@
           "return_date": null
         },
         {
-          "price": 509.0,
+          "price": 530.0,
           "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/LON0212PER1",
+          "deep_link": "https://www.aviasales.com/search/LON1212PER1",
           "origin": "LON",
-          "depart_date": "2026-12-02",
+          "depart_date": "2026-12-12",
           "return_date": null
         },
         {
-          "price": 509.0,
+          "price": 532.0,
           "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/LON0312PER1",
+          "deep_link": "https://www.aviasales.com/search/LON1412PER1",
           "origin": "LON",
-          "depart_date": "2026-12-03",
+          "depart_date": "2026-12-14",
           "return_date": null
         }
       ],
@@ -1885,33 +1893,21 @@
         {
           "date": "2026-11-30",
           "min_price": 496.0
+        },
+        {
+          "date": "2026-12-02",
+          "min_price": 544.0
         }
       ],
       "current_cheapest": {
-        "price": 496.0,
+        "price": 544.0,
         "carrier": null,
-        "deep_link": "https://www.aviasales.com/search/LON0612SYD1",
+        "deep_link": "https://www.aviasales.com/search/LON0412SYD1",
         "origin": "LON",
-        "depart_date": "2026-12-06",
+        "depart_date": "2026-12-04",
         "return_date": null
       },
       "options": [
-        {
-          "price": 496.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/LON0612SYD1",
-          "origin": "LON",
-          "depart_date": "2026-12-06",
-          "return_date": null
-        },
-        {
-          "price": 520.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/LON0512SYD1",
-          "origin": "LON",
-          "depart_date": "2026-12-05",
-          "return_date": null
-        },
         {
           "price": 544.0,
           "carrier": null,
@@ -1929,6 +1925,14 @@
           "return_date": null
         },
         {
+          "price": 575.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/LON0712SYD1",
+          "origin": "LON",
+          "depart_date": "2026-12-07",
+          "return_date": null
+        },
+        {
           "price": 584.0,
           "carrier": null,
           "deep_link": "https://www.aviasales.com/search/LON0812SYD1",
@@ -1937,15 +1941,23 @@
           "return_date": null
         },
         {
-          "price": 590.0,
+          "price": 599.0,
           "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/LON0712SYD1",
+          "deep_link": "https://www.aviasales.com/search/LON0512SYD1",
           "origin": "LON",
-          "depart_date": "2026-12-07",
+          "depart_date": "2026-12-05",
           "return_date": null
         },
         {
-          "price": 593.0,
+          "price": 619.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/LON1412SYD1",
+          "origin": "LON",
+          "depart_date": "2026-12-14",
+          "return_date": null
+        },
+        {
+          "price": 630.0,
           "carrier": null,
           "deep_link": "https://www.aviasales.com/search/LON1312SYD1",
           "origin": "LON",
@@ -1953,11 +1965,11 @@
           "return_date": null
         },
         {
-          "price": 611.0,
+          "price": 643.0,
           "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/LON0112SYD1",
+          "deep_link": "https://www.aviasales.com/search/LON1112SYD1",
           "origin": "LON",
-          "depart_date": "2026-12-01",
+          "depart_date": "2026-12-11",
           "return_date": null
         }
       ],
@@ -2300,6 +2312,10 @@
         },
         {
           "date": "2026-11-30",
+          "min_price": 544.0
+        },
+        {
+          "date": "2026-12-02",
           "min_price": 544.0
         }
       ],
@@ -2713,33 +2729,21 @@
         {
           "date": "2026-11-30",
           "min_price": 606.0
+        },
+        {
+          "date": "2026-12-02",
+          "min_price": 702.0
         }
       ],
       "current_cheapest": {
-        "price": 606.0,
+        "price": 702.0,
         "carrier": null,
-        "deep_link": "https://www.aviasales.com/search/LON3011BNE1",
+        "deep_link": "https://www.aviasales.com/search/LON1012BNE1",
         "origin": "LON",
-        "depart_date": "2026-11-30",
+        "depart_date": "2026-12-10",
         "return_date": null
       },
       "options": [
-        {
-          "price": 606.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/LON3011BNE1",
-          "origin": "LON",
-          "depart_date": "2026-11-30",
-          "return_date": null
-        },
-        {
-          "price": 670.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/LON0912BNE1",
-          "origin": "LON",
-          "depart_date": "2026-12-09",
-          "return_date": null
-        },
         {
           "price": 702.0,
           "carrier": null,
@@ -3073,6 +3077,10 @@
         {
           "date": "2026-11-30",
           "min_price": 383.0
+        },
+        {
+          "date": "2026-12-02",
+          "min_price": 383.0
         }
       ],
       "current_cheapest": {
@@ -3093,43 +3101,11 @@
           "return_date": null
         },
         {
-          "price": 407.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/LON0112TYO1",
-          "origin": "LON",
-          "depart_date": "2026-12-01",
-          "return_date": null
-        },
-        {
-          "price": 417.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/LON1501TYO1",
-          "origin": "LON",
-          "depart_date": "2027-01-15",
-          "return_date": null
-        },
-        {
           "price": 429.0,
           "carrier": null,
           "deep_link": "https://www.aviasales.com/search/LON1412TYO1",
           "origin": "LON",
           "depart_date": "2026-12-14",
-          "return_date": null
-        },
-        {
-          "price": 440.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/LON0501TYO1",
-          "origin": "LON",
-          "depart_date": "2027-01-05",
-          "return_date": null
-        },
-        {
-          "price": 451.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/LON0612TYO1",
-          "origin": "LON",
-          "depart_date": "2026-12-06",
           "return_date": null
         },
         {
@@ -3146,6 +3122,38 @@
           "deep_link": "https://www.aviasales.com/search/LON1212TYO1",
           "origin": "LON",
           "depart_date": "2026-12-12",
+          "return_date": null
+        },
+        {
+          "price": 458.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/LON1101TYO1",
+          "origin": "LON",
+          "depart_date": "2027-01-11",
+          "return_date": null
+        },
+        {
+          "price": 461.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/LON0612TYO1",
+          "origin": "LON",
+          "depart_date": "2026-12-06",
+          "return_date": null
+        },
+        {
+          "price": 464.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/LON0512TYO1",
+          "origin": "LON",
+          "depart_date": "2026-12-05",
+          "return_date": null
+        },
+        {
+          "price": 471.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/LON1201TYO1",
+          "origin": "LON",
+          "depart_date": "2027-01-12",
           "return_date": null
         }
       ],
@@ -3581,6 +3589,10 @@
         {
           "date": "2026-11-30",
           "min_price": 286.0
+        },
+        {
+          "date": "2026-12-02",
+          "min_price": 286.0
         }
       ],
       "current_cheapest": {
@@ -3601,22 +3613,6 @@
           "return_date": null
         },
         {
-          "price": 300.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO1412PER1",
-          "origin": "TYO",
-          "depart_date": "2026-12-14",
-          "return_date": null
-        },
-        {
-          "price": 303.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO1312PER1",
-          "origin": "TYO",
-          "depart_date": "2026-12-13",
-          "return_date": null
-        },
-        {
           "price": 306.0,
           "carrier": null,
           "deep_link": "https://www.aviasales.com/search/TYO1212PER1",
@@ -3625,19 +3621,27 @@
           "return_date": null
         },
         {
-          "price": 331.0,
+          "price": 328.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/TYO1312PER1",
+          "origin": "TYO",
+          "depart_date": "2026-12-13",
+          "return_date": null
+        },
+        {
+          "price": 328.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/TYO1412PER1",
+          "origin": "TYO",
+          "depart_date": "2026-12-14",
+          "return_date": null
+        },
+        {
+          "price": 328.0,
           "carrier": null,
           "deep_link": "https://www.aviasales.com/search/TYO1512PER1",
           "origin": "TYO",
           "depart_date": "2026-12-15",
-          "return_date": null
-        },
-        {
-          "price": 331.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO1612PER1",
-          "origin": "TYO",
-          "depart_date": "2026-12-16",
           "return_date": null
         },
         {
@@ -3649,11 +3653,19 @@
           "return_date": null
         },
         {
-          "price": 409.0,
+          "price": 345.0,
           "carrier": null,
           "deep_link": "https://www.aviasales.com/search/TYO1712PER1",
           "origin": "TYO",
           "depart_date": "2026-12-17",
+          "return_date": null
+        },
+        {
+          "price": 345.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/TYO1812PER1",
+          "origin": "TYO",
+          "depart_date": "2026-12-18",
           "return_date": null
         }
       ],
@@ -3931,6 +3943,10 @@
         {
           "date": "2026-11-30",
           "min_price": 275.0
+        },
+        {
+          "date": "2026-12-02",
+          "min_price": 275.0
         }
       ],
       "current_cheapest": {
@@ -3951,6 +3967,14 @@
           "return_date": null
         },
         {
+          "price": 279.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/TYO0812SYD1",
+          "origin": "TYO",
+          "depart_date": "2026-12-08",
+          "return_date": null
+        },
+        {
           "price": 281.0,
           "carrier": null,
           "deep_link": "https://www.aviasales.com/search/TYO1112SYD1",
@@ -3964,14 +3988,6 @@
           "deep_link": "https://www.aviasales.com/search/TYO1212SYD1",
           "origin": "TYO",
           "depart_date": "2026-12-12",
-          "return_date": null
-        },
-        {
-          "price": 281.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO1412SYD1",
-          "origin": "TYO",
-          "depart_date": "2026-12-14",
           "return_date": null
         },
         {
@@ -3991,19 +4007,19 @@
           "return_date": null
         },
         {
-          "price": 287.0,
+          "price": 292.0,
           "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO0812SYD1",
+          "deep_link": "https://www.aviasales.com/search/TYO1412SYD1",
           "origin": "TYO",
-          "depart_date": "2026-12-08",
+          "depart_date": "2026-12-14",
           "return_date": null
         },
         {
-          "price": 287.0,
+          "price": 298.0,
           "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO0212SYD1",
+          "deep_link": "https://www.aviasales.com/search/TYO1312SYD1",
           "origin": "TYO",
-          "depart_date": "2026-12-02",
+          "depart_date": "2026-12-13",
           "return_date": null
         }
       ],
@@ -4281,33 +4297,21 @@
         {
           "date": "2026-11-30",
           "min_price": 277.0
+        },
+        {
+          "date": "2026-12-02",
+          "min_price": 281.0
         }
       ],
       "current_cheapest": {
-        "price": 277.0,
+        "price": 281.0,
         "carrier": null,
-        "deep_link": "https://www.aviasales.com/search/TYO1012MEL1",
+        "deep_link": "https://www.aviasales.com/search/TYO1212MEL1",
         "origin": "TYO",
-        "depart_date": "2026-12-10",
+        "depart_date": "2026-12-12",
         "return_date": null
       },
       "options": [
-        {
-          "price": 277.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO1012MEL1",
-          "origin": "TYO",
-          "depart_date": "2026-12-10",
-          "return_date": null
-        },
-        {
-          "price": 279.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO1112MEL1",
-          "origin": "TYO",
-          "depart_date": "2026-12-11",
-          "return_date": null
-        },
         {
           "price": 281.0,
           "carrier": null,
@@ -4325,23 +4329,23 @@
           "return_date": null
         },
         {
-          "price": 286.0,
+          "price": 292.0,
           "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO0912MEL1",
+          "deep_link": "https://www.aviasales.com/search/TYO1112MEL1",
           "origin": "TYO",
-          "depart_date": "2026-12-09",
+          "depart_date": "2026-12-11",
           "return_date": null
         },
         {
-          "price": 289.0,
+          "price": 303.0,
           "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO0812MEL1",
+          "deep_link": "https://www.aviasales.com/search/TYO1012MEL1",
           "origin": "TYO",
-          "depart_date": "2026-12-08",
+          "depart_date": "2026-12-10",
           "return_date": null
         },
         {
-          "price": 385.0,
+          "price": 336.0,
           "carrier": null,
           "deep_link": "https://www.aviasales.com/search/TYO1412MEL1",
           "origin": "TYO",
@@ -4349,11 +4353,27 @@
           "return_date": null
         },
         {
-          "price": 385.0,
+          "price": 336.0,
           "carrier": null,
           "deep_link": "https://www.aviasales.com/search/TYO1512MEL1",
           "origin": "TYO",
           "depart_date": "2026-12-15",
+          "return_date": null
+        },
+        {
+          "price": 336.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/TYO1612MEL1",
+          "origin": "TYO",
+          "depart_date": "2026-12-16",
+          "return_date": null
+        },
+        {
+          "price": 336.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/TYO1712MEL1",
+          "origin": "TYO",
+          "depart_date": "2026-12-17",
           "return_date": null
         }
       ],
@@ -4603,6 +4623,10 @@
         {
           "date": "2026-11-30",
           "min_price": 363.0
+        },
+        {
+          "date": "2026-12-02",
+          "min_price": 363.0
         }
       ],
       "current_cheapest": {
@@ -4623,11 +4647,35 @@
           "return_date": null
         },
         {
+          "price": 369.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/TYO1612BNE1",
+          "origin": "TYO",
+          "depart_date": "2026-12-16",
+          "return_date": null
+        },
+        {
           "price": 370.0,
           "carrier": null,
           "deep_link": "https://www.aviasales.com/search/TYO1212BNE1",
           "origin": "TYO",
           "depart_date": "2026-12-12",
+          "return_date": null
+        },
+        {
+          "price": 371.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/TYO1512BNE1",
+          "origin": "TYO",
+          "depart_date": "2026-12-15",
+          "return_date": null
+        },
+        {
+          "price": 375.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/TYO1412BNE1",
+          "origin": "TYO",
+          "depart_date": "2026-12-14",
           "return_date": null
         },
         {
@@ -4647,35 +4695,11 @@
           "return_date": null
         },
         {
-          "price": 434.0,
+          "price": 433.0,
           "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO1102BNE1",
+          "deep_link": "https://www.aviasales.com/search/TYO1712BNE1",
           "origin": "TYO",
-          "depart_date": "2027-02-11",
-          "return_date": null
-        },
-        {
-          "price": 435.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO1412BNE1",
-          "origin": "TYO",
-          "depart_date": "2026-12-14",
-          "return_date": null
-        },
-        {
-          "price": 435.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO1512BNE1",
-          "origin": "TYO",
-          "depart_date": "2026-12-15",
-          "return_date": null
-        },
-        {
-          "price": 435.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO1612BNE1",
-          "origin": "TYO",
-          "depart_date": "2026-12-16",
+          "depart_date": "2026-12-17",
           "return_date": null
         }
       ],
@@ -4763,6 +4787,10 @@
         },
         {
           "date": "2026-11-30",
+          "min_price": 638.0
+        },
+        {
+          "date": "2026-12-02",
           "min_price": 638.0
         }
       ],
@@ -5826,11 +5854,11 @@
         }
       ],
       "direct": {
-        "price": 496.0,
+        "price": 544.0,
         "carrier": null,
-        "deep_link": "https://www.aviasales.com/search/LON0612SYD1",
+        "deep_link": "https://www.aviasales.com/search/LON0412SYD1",
         "origin": "LON",
-        "depart_date": "2026-12-06",
+        "depart_date": "2026-12-04",
         "return_date": null,
         "route": "LON-SYD one-way"
       }
@@ -5839,7 +5867,7 @@
       "label": "LON \u2192 Japan \u2192 MEL",
       "min_gap_days": 31,
       "best": {
-        "total": 820.0,
+        "total": 730.0,
         "first": {
           "price": 383.0,
           "carrier": null,
@@ -5850,19 +5878,19 @@
           "destination": "TYO"
         },
         "second": {
-          "price": 437.0,
+          "price": 347.0,
           "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO3101MEL1",
+          "deep_link": "https://www.aviasales.com/search/TYO0302MEL1",
           "origin": "TYO",
-          "depart_date": "2027-01-31",
+          "depart_date": "2027-02-03",
           "return_date": null,
           "destination": "MEL"
         },
-        "gap_days": 58
+        "gap_days": 61
       },
       "options": [
         {
-          "total": 820.0,
+          "total": 730.0,
           "first": {
             "price": 383.0,
             "carrier": null,
@@ -5873,18 +5901,18 @@
             "destination": "TYO"
           },
           "second": {
-            "price": 437.0,
+            "price": 347.0,
             "carrier": null,
-            "deep_link": "https://www.aviasales.com/search/TYO3101MEL1",
+            "deep_link": "https://www.aviasales.com/search/TYO0302MEL1",
             "origin": "TYO",
-            "depart_date": "2027-01-31",
+            "depart_date": "2027-02-03",
             "return_date": null,
             "destination": "MEL"
           },
-          "gap_days": 58
+          "gap_days": 61
         },
         {
-          "total": 909.0,
+          "total": 730.0,
           "first": {
             "price": 383.0,
             "carrier": null,
@@ -5895,18 +5923,18 @@
             "destination": "TYO"
           },
           "second": {
-            "price": 526.0,
+            "price": 347.0,
             "carrier": null,
-            "deep_link": "https://www.aviasales.com/search/TYO1601MEL1",
+            "deep_link": "https://www.aviasales.com/search/TYO0402MEL1",
             "origin": "TYO",
-            "depart_date": "2027-01-16",
+            "depart_date": "2027-02-04",
             "return_date": null,
             "destination": "MEL"
           },
-          "gap_days": 43
+          "gap_days": 62
         },
         {
-          "total": 909.0,
+          "total": 730.0,
           "first": {
             "price": 383.0,
             "carrier": null,
@@ -5917,18 +5945,18 @@
             "destination": "TYO"
           },
           "second": {
-            "price": 526.0,
+            "price": 347.0,
             "carrier": null,
-            "deep_link": "https://www.aviasales.com/search/TYO1701MEL1",
+            "deep_link": "https://www.aviasales.com/search/TYO0502MEL1",
             "origin": "TYO",
-            "depart_date": "2027-01-17",
+            "depart_date": "2027-02-05",
             "return_date": null,
             "destination": "MEL"
           },
-          "gap_days": 44
+          "gap_days": 63
         },
         {
-          "total": 909.0,
+          "total": 730.0,
           "first": {
             "price": 383.0,
             "carrier": null,
@@ -5939,18 +5967,18 @@
             "destination": "TYO"
           },
           "second": {
-            "price": 526.0,
+            "price": 347.0,
             "carrier": null,
-            "deep_link": "https://www.aviasales.com/search/TYO1801MEL1",
+            "deep_link": "https://www.aviasales.com/search/TYO0602MEL1",
             "origin": "TYO",
-            "depart_date": "2027-01-18",
+            "depart_date": "2027-02-06",
             "return_date": null,
             "destination": "MEL"
           },
-          "gap_days": 45
+          "gap_days": 64
         },
         {
-          "total": 909.0,
+          "total": 730.0,
           "first": {
             "price": 383.0,
             "carrier": null,
@@ -5961,15 +5989,15 @@
             "destination": "TYO"
           },
           "second": {
-            "price": 526.0,
+            "price": 347.0,
             "carrier": null,
-            "deep_link": "https://www.aviasales.com/search/TYO1901MEL1",
+            "deep_link": "https://www.aviasales.com/search/TYO0702MEL1",
             "origin": "TYO",
-            "depart_date": "2027-01-19",
+            "depart_date": "2027-02-07",
             "return_date": null,
             "destination": "MEL"
           },
-          "gap_days": 46
+          "gap_days": 65
         }
       ],
       "direct": {
@@ -6120,11 +6148,11 @@
         }
       ],
       "direct": {
-        "price": 606.0,
+        "price": 702.0,
         "carrier": null,
-        "deep_link": "https://www.aviasales.com/search/LON3011BNE1",
+        "deep_link": "https://www.aviasales.com/search/LON1012BNE1",
         "origin": "LON",
-        "depart_date": "2026-11-30",
+        "depart_date": "2026-12-10",
         "return_date": null,
         "route": "LON-BNE one-way"
       }
