@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:42:37.531051+00:00",
+  "generated_at": "2026-12-07T22:16:18.125830+00:00",
   "base": "LON",
   "corridors": [
     {
@@ -2485,11 +2485,11 @@
           "return_date": null
         },
         {
-          "price": 685.0,
+          "price": 684.0,
           "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/LON1301MEL1",
+          "deep_link": "https://www.aviasales.com/search/LON1501MEL1",
           "origin": "LON",
-          "depart_date": "2027-01-13",
+          "depart_date": "2027-01-15",
           "return_date": null
         }
       ],
@@ -6160,7 +6160,7 @@
       {
         "destination": "MIL",
         "origin": "LON",
-        "price": 37.0,
+        "price": 36.0,
         "deep_link": "https://www.aviasales.com/search/LON2912MIL09011",
         "depart_date": "2026-12-29",
         "return_date": "2027-01-09",
@@ -6185,40 +6185,13 @@
         "destination_name": "Tirana, Albania"
       },
       {
-        "destination": "CPH",
-        "origin": "LON",
-        "price": 40.0,
-        "deep_link": "https://www.aviasales.com/search/LON0601CPH10011",
-        "depart_date": "2027-01-06",
-        "return_date": "2027-01-10",
-        "destination_name": "Copenhagen, Denmark"
-      },
-      {
         "destination": "PMF",
         "origin": "LON",
-        "price": 40.0,
+        "price": 41.0,
         "deep_link": "https://www.aviasales.com/search/LON1312PMF20121",
         "depart_date": "2026-12-13",
         "return_date": "2026-12-20",
         "destination_name": "Parma, Italy"
-      },
-      {
-        "destination": "ALC",
-        "origin": "LON",
-        "price": 41.0,
-        "deep_link": "https://www.aviasales.com/search/LON1412ALC20121",
-        "depart_date": "2026-12-14",
-        "return_date": "2026-12-20",
-        "destination_name": "Alicante, Spain"
-      },
-      {
-        "destination": "DUB",
-        "origin": "LON",
-        "price": 41.0,
-        "deep_link": "https://www.aviasales.com/search/LON1012DUB15121",
-        "depart_date": "2026-12-10",
-        "return_date": "2026-12-15",
-        "destination_name": "Dublin, Ireland"
       },
       {
         "destination": "BCN",
@@ -6228,6 +6201,15 @@
         "depart_date": "2027-01-02",
         "return_date": "2027-01-10",
         "destination_name": "Barcelona, Spain"
+      },
+      {
+        "destination": "CPH",
+        "origin": "LON",
+        "price": 43.0,
+        "deep_link": "https://www.aviasales.com/search/LON0501CPH12011",
+        "depart_date": "2027-01-05",
+        "return_date": "2027-01-12",
+        "destination_name": "Copenhagen, Denmark"
       },
       {
         "destination": "FUE",
@@ -6246,6 +6228,15 @@
         "depart_date": "2027-01-02",
         "return_date": "2027-01-16",
         "destination_name": "Warsaw, Poland"
+      },
+      {
+        "destination": "GOA",
+        "origin": "LON",
+        "price": 44.0,
+        "deep_link": "https://www.aviasales.com/search/LON0701GOA17011",
+        "depart_date": "2027-01-07",
+        "return_date": "2027-01-17",
+        "destination_name": "Genoa, Italy"
       },
       {
         "destination": "ORK",
@@ -6275,22 +6266,31 @@
         "destination_name": "Faro, Portugal"
       },
       {
-        "destination": "VLC",
+        "destination": "WRO",
         "origin": "LON",
-        "price": 52.0,
-        "deep_link": "https://www.aviasales.com/search/LON1312VLC14121",
-        "depart_date": "2026-12-13",
-        "return_date": "2026-12-14",
-        "destination_name": "Valencia, Spain"
+        "price": 50.0,
+        "deep_link": "https://www.aviasales.com/search/LON0701WRO11011",
+        "depart_date": "2027-01-07",
+        "return_date": "2027-01-11",
+        "destination_name": "Wroclaw, Poland"
       },
       {
-        "destination": "CGN",
+        "destination": "POZ",
         "origin": "LON",
-        "price": 53.0,
-        "deep_link": "https://www.aviasales.com/search/LON0101CGN04011",
-        "depart_date": "2027-01-01",
-        "return_date": "2027-01-04",
-        "destination_name": "Cologne, Germany"
+        "price": 51.0,
+        "deep_link": "https://www.aviasales.com/search/LON1012POZ14121",
+        "depart_date": "2026-12-10",
+        "return_date": "2026-12-14",
+        "destination_name": "Poznan, Poland"
+      },
+      {
+        "destination": "TCI",
+        "origin": "LON",
+        "price": 51.0,
+        "deep_link": "https://www.aviasales.com/search/LON1212TCI19121",
+        "depart_date": "2026-12-12",
+        "return_date": "2026-12-19",
+        "destination_name": "Tenerife, Spain"
       }
     ],
     "title": "Inspiration \u2014 Europe returns from London, next 31 days"
