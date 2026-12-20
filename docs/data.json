@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:45:09.092086+00:00",
+  "generated_at": "2026-12-20T14:57:14.633493+00:00",
   "base": "LON",
   "corridors": [
     {
@@ -4587,19 +4587,27 @@
           "return_date": null
         },
         {
+          "price": 392.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/TYO2312SYD1",
+          "origin": "TYO",
+          "depart_date": "2026-12-23",
+          "return_date": null
+        },
+        {
+          "price": 392.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/TYO2412SYD1",
+          "origin": "TYO",
+          "depart_date": "2026-12-24",
+          "return_date": null
+        },
+        {
           "price": 404.0,
           "carrier": null,
           "deep_link": "https://www.aviasales.com/search/TYO2512SYD1",
           "origin": "TYO",
           "depart_date": "2026-12-25",
-          "return_date": null
-        },
-        {
-          "price": 427.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO2312SYD1",
-          "origin": "TYO",
-          "depart_date": "2026-12-23",
           "return_date": null
         },
         {
@@ -4616,14 +4624,6 @@
           "deep_link": "https://www.aviasales.com/search/TYO2712SYD1",
           "origin": "TYO",
           "depart_date": "2026-12-27",
-          "return_date": null
-        },
-        {
-          "price": 473.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO2412SYD1",
-          "origin": "TYO",
-          "depart_date": "2026-12-24",
           "return_date": null
         },
         {
@@ -5382,18 +5382,26 @@
         },
         {
           "date": "2026-12-20",
-          "min_price": 504.0
+          "min_price": 295.0
         }
       ],
       "current_cheapest": {
-        "price": 504.0,
+        "price": 295.0,
         "carrier": null,
-        "deep_link": "https://www.aviasales.com/search/TYO0402BNE1",
+        "deep_link": "https://www.aviasales.com/search/TYO2912BNE1",
         "origin": "TYO",
-        "depart_date": "2027-02-04",
+        "depart_date": "2026-12-29",
         "return_date": null
       },
       "options": [
+        {
+          "price": 295.0,
+          "carrier": null,
+          "deep_link": "https://www.aviasales.com/search/TYO2912BNE1",
+          "origin": "TYO",
+          "depart_date": "2026-12-29",
+          "return_date": null
+        },
         {
           "price": 504.0,
           "carrier": null,
@@ -5448,14 +5456,6 @@
           "deep_link": "https://www.aviasales.com/search/TYO1002BNE1",
           "origin": "TYO",
           "depart_date": "2027-02-10",
-          "return_date": null
-        },
-        {
-          "price": 504.0,
-          "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/TYO1102BNE1",
-          "origin": "TYO",
-          "depart_date": "2027-02-11",
           "return_date": null
         }
       ],
@@ -6441,7 +6441,7 @@
           "gap_days": 32
         },
         {
-          "total": 918.0,
+          "total": 912.0,
           "first": {
             "price": 422.0,
             "carrier": null,
@@ -6452,7 +6452,7 @@
             "destination": "TYO"
           },
           "second": {
-            "price": 496.0,
+            "price": 490.0,
             "carrier": null,
             "deep_link": "https://www.aviasales.com/search/TYO1402SYD1",
             "origin": "TYO",
@@ -6463,7 +6463,7 @@
           "gap_days": 31
         },
         {
-          "total": 956.0,
+          "total": 952.0,
           "first": {
             "price": 462.0,
             "carrier": null,
@@ -6474,18 +6474,18 @@
             "destination": "TYO"
           },
           "second": {
-            "price": 494.0,
+            "price": 490.0,
             "carrier": null,
-            "deep_link": "https://www.aviasales.com/search/TYO0902SYD1",
+            "deep_link": "https://www.aviasales.com/search/TYO1002SYD1",
             "origin": "TYO",
-            "depart_date": "2027-02-09",
+            "depart_date": "2027-02-10",
             "return_date": null,
             "destination": "SYD"
           },
-          "gap_days": 44
+          "gap_days": 45
         },
         {
-          "total": 958.0,
+          "total": 952.0,
           "first": {
             "price": 462.0,
             "carrier": null,
@@ -6496,7 +6496,7 @@
             "destination": "TYO"
           },
           "second": {
-            "price": 496.0,
+            "price": 490.0,
             "carrier": null,
             "deep_link": "https://www.aviasales.com/search/TYO1102SYD1",
             "origin": "TYO",
@@ -6507,7 +6507,7 @@
           "gap_days": 46
         },
         {
-          "total": 958.0,
+          "total": 952.0,
           "first": {
             "price": 462.0,
             "carrier": null,
@@ -6518,7 +6518,7 @@
             "destination": "TYO"
           },
           "second": {
-            "price": 496.0,
+            "price": 490.0,
             "carrier": null,
             "deep_link": "https://www.aviasales.com/search/TYO1202SYD1",
             "origin": "TYO",
@@ -6838,13 +6838,13 @@
     "domestic": [],
     "international": [
       {
-        "destination": "DUB",
+        "destination": "CPH",
         "origin": "LON",
-        "price": 33.0,
-        "deep_link": "https://www.aviasales.com/search/LON1101DUB17011",
-        "depart_date": "2027-01-11",
+        "price": 34.0,
+        "deep_link": "https://www.aviasales.com/search/LON1501CPH17011",
+        "depart_date": "2027-01-15",
         "return_date": "2027-01-17",
-        "destination_name": "Dublin, Ireland"
+        "destination_name": "Copenhagen, Denmark"
       },
       {
         "destination": "MIL",
@@ -6883,6 +6883,15 @@
         "destination_name": "Malta, Malta"
       },
       {
+        "destination": "ORK",
+        "origin": "LON",
+        "price": 37.0,
+        "deep_link": "https://www.aviasales.com/search/LON0701ORK12011",
+        "depart_date": "2027-01-07",
+        "return_date": "2027-01-12",
+        "destination_name": "Cork, Ireland"
+      },
+      {
         "destination": "PMF",
         "origin": "LON",
         "price": 37.0,
@@ -6899,15 +6908,6 @@
         "depart_date": "2027-01-13",
         "return_date": "2027-01-17",
         "destination_name": "Tirana, Albania"
-      },
-      {
-        "destination": "CPH",
-        "origin": "LON",
-        "price": 38.0,
-        "deep_link": "https://www.aviasales.com/search/LON1501CPH17011",
-        "depart_date": "2027-01-15",
-        "return_date": "2027-01-17",
-        "destination_name": "Copenhagen, Denmark"
       },
       {
         "destination": "NUE",
@@ -6928,6 +6928,15 @@
         "destination_name": "Barcelona, Spain"
       },
       {
+        "destination": "ROM",
+        "origin": "LON",
+        "price": 40.0,
+        "deep_link": "https://www.aviasales.com/search/LON1901ROM22011",
+        "depart_date": "2027-01-19",
+        "return_date": "2027-01-22",
+        "destination_name": "Rome, Italy"
+      },
+      {
         "destination": "PSA",
         "origin": "LON",
         "price": 41.0,
@@ -6935,6 +6944,15 @@
         "depart_date": "2027-01-14",
         "return_date": "2027-01-17",
         "destination_name": "Pisa, Italy"
+      },
+      {
+        "destination": "TCI",
+        "origin": "LON",
+        "price": 42.0,
+        "deep_link": "https://www.aviasales.com/search/LON0901TCI15011",
+        "depart_date": "2027-01-09",
+        "return_date": "2027-01-15",
+        "destination_name": "Tenerife, Spain"
       },
       {
         "destination": "AGP",
@@ -6953,24 +6971,6 @@
         "depart_date": "2027-01-11",
         "return_date": "2027-01-15",
         "destination_name": "Budapest, Hungary"
-      },
-      {
-        "destination": "VRN",
-        "origin": "LON",
-        "price": 44.0,
-        "deep_link": "https://www.aviasales.com/search/LON1601VRN22011",
-        "depart_date": "2027-01-16",
-        "return_date": "2027-01-22",
-        "destination_name": "Verona, Italy"
-      },
-      {
-        "destination": "ROM",
-        "origin": "LON",
-        "price": 45.0,
-        "deep_link": "https://www.aviasales.com/search/LON1901ROM22011",
-        "depart_date": "2027-01-19",
-        "return_date": "2027-01-22",
-        "destination_name": "Rome, Italy"
       }
     ],
     "title": "Inspiration \u2014 Europe returns from London, next 31 days"
