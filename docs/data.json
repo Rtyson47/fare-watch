@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:40:49.975499+00:00",
+  "generated_at": "2026-12-29T16:52:12.245474+00:00",
   "base": "LON",
   "corridors": [
     {
@@ -7000,24 +7000,6 @@
     "domestic": [],
     "international": [
       {
-        "destination": "MIL",
-        "origin": "LON",
-        "price": 33.0,
-        "deep_link": "https://www.aviasales.com/search/LON2001MIL24011",
-        "depart_date": "2027-01-20",
-        "return_date": "2027-01-24",
-        "destination_name": "Milan, Italy"
-      },
-      {
-        "destination": "DUB",
-        "origin": "LON",
-        "price": 34.0,
-        "deep_link": "https://www.aviasales.com/search/LON2801DUB08021",
-        "depart_date": "2027-01-28",
-        "return_date": "2027-02-08",
-        "destination_name": "Dublin, Ireland"
-      },
-      {
         "destination": "EIN",
         "origin": "LON",
         "price": 34.0,
@@ -7025,6 +7007,15 @@
         "depart_date": "2027-01-22",
         "return_date": "2027-01-23",
         "destination_name": "Eindhoven, Netherlands"
+      },
+      {
+        "destination": "MIL",
+        "origin": "LON",
+        "price": 34.0,
+        "deep_link": "https://www.aviasales.com/search/LON2701MIL27011",
+        "depart_date": "2027-01-27",
+        "return_date": "2027-01-27",
+        "destination_name": "Milan, Italy"
       },
       {
         "destination": "POZ",
@@ -7045,22 +7036,13 @@
         "destination_name": "Aarhus, Denmark"
       },
       {
-        "destination": "BCN",
+        "destination": "DUB",
         "origin": "LON",
         "price": 35.0,
-        "deep_link": "https://www.aviasales.com/search/LON2401BCN27011",
-        "depart_date": "2027-01-24",
-        "return_date": "2027-01-27",
-        "destination_name": "Barcelona, Spain"
-      },
-      {
-        "destination": "FRA",
-        "origin": "LON",
-        "price": 35.0,
-        "deep_link": "https://www.aviasales.com/search/LON1501FRA17011",
-        "depart_date": "2027-01-15",
-        "return_date": "2027-01-17",
-        "destination_name": "Frankfurt, Germany"
+        "deep_link": "https://www.aviasales.com/search/LON2001DUB22011",
+        "depart_date": "2027-01-20",
+        "return_date": "2027-01-22",
+        "destination_name": "Dublin, Ireland"
       },
       {
         "destination": "TRN",
@@ -7070,24 +7052,6 @@
         "depart_date": "2027-01-16",
         "return_date": "2027-01-23",
         "destination_name": "Turin, Italy"
-      },
-      {
-        "destination": "VRN",
-        "origin": "LON",
-        "price": 35.0,
-        "deep_link": "https://www.aviasales.com/search/LON1601VRN22011",
-        "depart_date": "2027-01-16",
-        "return_date": "2027-01-22",
-        "destination_name": "Verona, Italy"
-      },
-      {
-        "destination": "KIR",
-        "origin": "LON",
-        "price": 36.0,
-        "deep_link": "https://www.aviasales.com/search/LON0301KIR06011",
-        "depart_date": "2027-01-03",
-        "return_date": "2027-01-06",
-        "destination_name": "Kerry County, Ireland"
       },
       {
         "destination": "LYS",
@@ -7106,6 +7070,33 @@
         "depart_date": "2027-01-19",
         "return_date": "2027-01-29",
         "destination_name": "Tirana, Albania"
+      },
+      {
+        "destination": "VRN",
+        "origin": "LON",
+        "price": 36.0,
+        "deep_link": "https://www.aviasales.com/search/LON1601VRN22011",
+        "depart_date": "2027-01-16",
+        "return_date": "2027-01-22",
+        "destination_name": "Verona, Italy"
+      },
+      {
+        "destination": "BCN",
+        "origin": "LON",
+        "price": 37.0,
+        "deep_link": "https://www.aviasales.com/search/LON2401BCN27011",
+        "depart_date": "2027-01-24",
+        "return_date": "2027-01-27",
+        "destination_name": "Barcelona, Spain"
+      },
+      {
+        "destination": "KIR",
+        "origin": "LON",
+        "price": 37.0,
+        "deep_link": "https://www.aviasales.com/search/LON0301KIR07011",
+        "depart_date": "2027-01-03",
+        "return_date": "2027-01-07",
+        "destination_name": "Kerry County, Ireland"
       },
       {
         "destination": "LUX",
@@ -7133,6 +7124,15 @@
         "depart_date": "2027-01-15",
         "return_date": "2027-01-17",
         "destination_name": "Copenhagen, Denmark"
+      },
+      {
+        "destination": "MAD",
+        "origin": "LON",
+        "price": 38.0,
+        "deep_link": "https://www.aviasales.com/search/LON2901MAD31011",
+        "depart_date": "2027-01-29",
+        "return_date": "2027-01-31",
+        "destination_name": "Madrid, Spain"
       }
     ],
     "title": "Inspiration \u2014 Europe returns from London, next 31 days"
