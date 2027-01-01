@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:39:00.603076+00:00",
+  "generated_at": "2027-01-01T16:59:08.360486+00:00",
   "base": "LON",
   "corridors": [
     {
@@ -3261,23 +3261,27 @@
         {
           "date": "2026-12-31",
           "min_price": 889.0
+        },
+        {
+          "date": "2027-01-01",
+          "min_price": 910.0
         }
       ],
       "current_cheapest": {
-        "price": 889.0,
+        "price": 910.0,
         "carrier": null,
-        "deep_link": "https://www.aviasales.com/search/LON0101BNE1",
+        "deep_link": "https://www.aviasales.com/search/LON0201BNE1",
         "origin": "LON",
-        "depart_date": "2027-01-01",
+        "depart_date": "2027-01-02",
         "return_date": null
       },
       "options": [
         {
-          "price": 889.0,
+          "price": 910.0,
           "carrier": null,
-          "deep_link": "https://www.aviasales.com/search/LON0101BNE1",
+          "deep_link": "https://www.aviasales.com/search/LON0201BNE1",
           "origin": "LON",
-          "depart_date": "2027-01-01",
+          "depart_date": "2027-01-02",
           "return_date": null
         }
       ],
@@ -7162,11 +7166,11 @@
         }
       ],
       "direct": {
-        "price": 889.0,
+        "price": 910.0,
         "carrier": null,
-        "deep_link": "https://www.aviasales.com/search/LON0101BNE1",
+        "deep_link": "https://www.aviasales.com/search/LON0201BNE1",
         "origin": "LON",
-        "depart_date": "2027-01-01",
+        "depart_date": "2027-01-02",
         "return_date": null,
         "route": "LON-BNE one-way"
       }
@@ -7178,7 +7182,7 @@
       {
         "destination": "MIL",
         "origin": "LON",
-        "price": 34.0,
+        "price": 33.0,
         "deep_link": "https://www.aviasales.com/search/LON2801MIL03021",
         "depart_date": "2027-01-28",
         "return_date": "2027-02-03",
@@ -7188,9 +7192,9 @@
         "destination": "DUB",
         "origin": "LON",
         "price": 35.0,
-        "deep_link": "https://www.aviasales.com/search/LON2001DUB22011",
-        "depart_date": "2027-01-20",
-        "return_date": "2027-01-22",
+        "deep_link": "https://www.aviasales.com/search/LON1401DUB14011",
+        "depart_date": "2027-01-14",
+        "return_date": "2027-01-14",
         "destination_name": "Dublin, Ireland"
       },
       {
@@ -7212,31 +7216,31 @@
         "destination_name": "Kerry County, Ireland"
       },
       {
-        "destination": "LUX",
+        "destination": "SZY",
         "origin": "LON",
         "price": 37.0,
+        "deep_link": "https://www.aviasales.com/search/LON1501SZY17011",
+        "depart_date": "2027-01-15",
+        "return_date": "2027-01-17",
+        "destination_name": "Szymany, Poland"
+      },
+      {
+        "destination": "LUX",
+        "origin": "LON",
+        "price": 38.0,
         "deep_link": "https://www.aviasales.com/search/LON2301LUX25011",
         "depart_date": "2027-01-23",
         "return_date": "2027-01-25",
         "destination_name": "Luxembourg, Luxembourg"
       },
       {
-        "destination": "BCN",
+        "destination": "MAD",
         "origin": "LON",
         "price": 38.0,
-        "deep_link": "https://www.aviasales.com/search/LON3001BCN02021",
-        "depart_date": "2027-01-30",
-        "return_date": "2027-02-02",
-        "destination_name": "Barcelona, Spain"
-      },
-      {
-        "destination": "CPH",
-        "origin": "LON",
-        "price": 38.0,
-        "deep_link": "https://www.aviasales.com/search/LON1501CPH17011",
-        "depart_date": "2027-01-15",
-        "return_date": "2027-01-17",
-        "destination_name": "Copenhagen, Denmark"
+        "deep_link": "https://www.aviasales.com/search/LON2901MAD31011",
+        "depart_date": "2027-01-29",
+        "return_date": "2027-01-31",
+        "destination_name": "Madrid, Spain"
       },
       {
         "destination": "PMF",
@@ -7248,36 +7252,9 @@
         "destination_name": "Parma, Italy"
       },
       {
-        "destination": "SZY",
-        "origin": "LON",
-        "price": 38.0,
-        "deep_link": "https://www.aviasales.com/search/LON1501SZY17011",
-        "depart_date": "2027-01-15",
-        "return_date": "2027-01-17",
-        "destination_name": "Szymany, Poland"
-      },
-      {
-        "destination": "MAD",
-        "origin": "LON",
-        "price": 39.0,
-        "deep_link": "https://www.aviasales.com/search/LON2901MAD31011",
-        "depart_date": "2027-01-29",
-        "return_date": "2027-01-31",
-        "destination_name": "Madrid, Spain"
-      },
-      {
-        "destination": "EIN",
-        "origin": "LON",
-        "price": 40.0,
-        "deep_link": "https://www.aviasales.com/search/LON2001EIN23011",
-        "depart_date": "2027-01-20",
-        "return_date": "2027-01-23",
-        "destination_name": "Eindhoven, Netherlands"
-      },
-      {
         "destination": "FRA",
         "origin": "LON",
-        "price": 40.0,
+        "price": 39.0,
         "deep_link": "https://www.aviasales.com/search/LON2201FRA23011",
         "depart_date": "2027-01-22",
         "return_date": "2027-01-23",
@@ -7286,29 +7263,56 @@
       {
         "destination": "LYS",
         "origin": "LON",
-        "price": 40.0,
+        "price": 39.0,
         "deep_link": "https://www.aviasales.com/search/LON0901LYS09011",
         "depart_date": "2027-01-09",
         "return_date": "2027-01-09",
         "destination_name": "Lyon, France"
       },
       {
-        "destination": "PSA",
-        "origin": "LON",
-        "price": 40.0,
-        "deep_link": "https://www.aviasales.com/search/LON1401PSA17011",
-        "depart_date": "2027-01-14",
-        "return_date": "2027-01-17",
-        "destination_name": "Pisa, Italy"
-      },
-      {
         "destination": "TRN",
         "origin": "LON",
-        "price": 40.0,
+        "price": 39.0,
         "deep_link": "https://www.aviasales.com/search/LON3001TRN03021",
         "depart_date": "2027-01-30",
         "return_date": "2027-02-03",
         "destination_name": "Turin, Italy"
+      },
+      {
+        "destination": "BCN",
+        "origin": "LON",
+        "price": 40.0,
+        "deep_link": "https://www.aviasales.com/search/LON3101BCN01021",
+        "depart_date": "2027-01-31",
+        "return_date": "2027-02-01",
+        "destination_name": "Barcelona, Spain"
+      },
+      {
+        "destination": "CPH",
+        "origin": "LON",
+        "price": 40.0,
+        "deep_link": "https://www.aviasales.com/search/LON2201CPH24011",
+        "depart_date": "2027-01-22",
+        "return_date": "2027-01-24",
+        "destination_name": "Copenhagen, Denmark"
+      },
+      {
+        "destination": "EIN",
+        "origin": "LON",
+        "price": 40.0,
+        "deep_link": "https://www.aviasales.com/search/LON1601EIN16011",
+        "depart_date": "2027-01-16",
+        "return_date": "2027-01-16",
+        "destination_name": "Eindhoven, Netherlands"
+      },
+      {
+        "destination": "ORK",
+        "origin": "LON",
+        "price": 41.0,
+        "deep_link": "https://www.aviasales.com/search/LON1301ORK15011",
+        "depart_date": "2027-01-13",
+        "return_date": "2027-01-15",
+        "destination_name": "Cork, Ireland"
       }
     ],
     "title": "Inspiration \u2014 Europe returns from London, next 31 days"
